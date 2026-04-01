@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add these to your existing strings.xml file -->
+
+    <!-- Parts of Speech Content -->
+    <string name="parts_of_speech_content"><![CDATA[<b>NOUNS</b> - Naming Words\n• Person: boy, teacher, doctor\n• Place: school, park, home\n• Thing: book, ball, table\n• Animal: cat, dog, elephant\n\n<b>PRONOUNS</b> - Replacement Words\n• Instead of nouns: he, she, it, they\n• Example: Ravi is playing → He is playing.\n\n<b>VERBS</b> - Action Words\n• What someone does: run, eat, read, write\n\n<b>ADJECTIVES</b> - Describing Words\n• Tell us about nouns: big, small, happy, blue\n\n<b>ADVERBS</b> - How Words\n• Tell us how: quickly, slowly, happily]]></string>
+
+    <string name="parts_of_speech_examples"><![CDATA[1. The <b>dog</b> (noun) runs <b>quickly</b> (adverb) in the <b>big</b> (adjective) park.\n\n2. <b>She</b> (pronoun) <b>reads</b> (verb) a <b>colorful</b> (adjective) book.\n\n3. The <b>happy</b> (adjective) children <b>play</b> (verb) <b>happily</b> (adverb).]]></string>
+
+    <string name="parts_of_speech_tip">💡 Remember: Every sentence needs a NOUN and a VERB!</string>
+
+    <!-- Tenses Content -->
+    <string name="tenses_content"><![CDATA[<b>PRESENT TENSE</b> - Now/Regular\n• Simple Present: I eat an apple.\n• Present Continuous: I am eating an apple.\n\n<b>PAST TENSE</b> - Already Happened\n• Simple Past: I ate an apple yesterday.\n• Past Continuous: I was eating an apple.\n\n<b>FUTURE TENSE</b> - Will Happen\n• Simple Future: I will eat an apple tomorrow.\n• Future Continuous: I will be eating an apple.]]></string>
+
+    <string name="tenses_examples"><![CDATA[<b>Today</b> (Present):\n• I play cricket.\n• She is reading a book.\n\n<b>Yesterday</b> (Past):\n• I played cricket.\n• She was reading a book.\n\n<b>Tomorrow</b> (Future):\n• I will play cricket.\n• She will be reading a book.]]></string>
+
+    <string name="tenses_tip">💡 Look for time words: now (present), yesterday (past), tomorrow (future)!</string>
+
+    <!-- Sentences Content -->
+    <string name="sentences_content"><![CDATA[<b>4 TYPES OF SENTENCES:</b>\n\n1. <b>Statement</b> - Tells something\n   • The sun is bright.\n\n2. <b>Question</b> - Asks something\n   • Is the sun bright?\n   • Starts with: What, Where, When, Why, How\n\n3. <b>Command</b> - Tells to do something\n   • Close the door.\n   • Usually starts with a verb\n\n4. <b>Exclamation</b> - Shows strong feeling\n   • What a beautiful day!\n   • Wow! That\'s amazing!]]></string>
+
+    <string name="sentences_examples"><![CDATA[1. <b>Statement:</b> Birds can fly.\n2. <b>Question:</b> Can birds fly?\n3. <b>Command:</b> Look at the birds.\n4. <b>Exclamation:</b> How beautiful the birds are!]]></string>
+
+    <string name="sentences_tip">💡 Every sentence starts with a capital letter and ends with punctuation!</string>
+
+    <!-- Punctuation Content -->
+    <string name="punctuation_content"><![CDATA[<b>PERIOD (.)</b> - Full Stop\n• Ends a sentence: I love reading.\n\n<b>COMMA (,)</b> - Small Pause\n• Separates items: apples, bananas, oranges\n• After greetings: Hello, how are you?\n\n<b>QUESTION MARK (?)</b> - For Questions\n• What is your name?\n• Where do you live?\n\n<b>EXCLAMATION MARK (!)</b> - Strong Feeling\n• Hurray! We won!\n• Watch out!\n\n<b>QUOTATION MARKS (" ")</b> - What Someone Said\n• Mom said, "Finish your homework."]]></string>
+
+    <string name="punctuation_examples"><![CDATA[1. <b>Correct:</b> "I like apples, bananas, and oranges," she said.\n\n2. <b>Incorrect:</b> do you like pizza\n   <b>Correct:</b> Do you like pizza?\n\n3. <b>Correct:</b> Oh no! I forgot my book.]]></string>
+
+    <string name="punctuation_tip">💡 Punctuation marks are like traffic signals for reading!</string>
+
+    <!-- Common Mistakes Content -->
+    <string name="common_mistakes_content"><![CDATA[<b>COMMON ERRORS & CORRECTIONS:</b>\n\n<b>Plural Nouns:</b>\n• ❌ I have two pencil.\n• ✅ I have two pencils.\n• 💡 Tip: More than one → Add \'s\'\n\n<b>Subject-Verb Agreement:</b>\n• ❌ She don\'t like apples.\n• ✅ She doesn\'t like apples.\n• 💡 Tip: He/She/It → Use \'does\' not \'do\'\n\n<b>Their/There/They\'re:</b>\n• ❌ Their going to school.\n• ✅ They\'re going to school.\n• 💡 Tip: They\'re = They are]]></string>
+
+    <string name="common_mistakes_examples"><![CDATA[<b>Spot the Mistake:</b>\n1. Me and my friend plays football.\n   <b>Correct:</b> My friend and I play football.\n\n2. He have three toy.\n   <b>Correct:</b> He has three toys.\n\n3. Its a beautiful day.\n   <b>Correct:</b> It\'s a beautiful day.\n   💡 It\'s = It is]]></string>
+
+    <string name="common_mistakes_tip">💡 Read your sentence aloud to catch mistakes!</string>
+    <string name="app_name">Easy English Grammar</string>
+
+    <!-- Main Activity -->
+    <string name="welcome_title">Easy English Grammar</string>
+    <string name="welcome_subtitle">Learn English the Fun Way!</string>
+    <string name="choose_topic">Choose a Topic:</string>
+
+    <!-- Topics -->
+    <string name="topic_parts_of_speech">Parts of Speech</string>
+    <string name="topic_tenses">Tenses</string>
+    <string name="topic_sentences">Sentences</string>
+    <string name="topic_punctuation">Punctuation</string>
+    <string name="topic_common_mistakes">Common Mistakes</string>
+
+    <!-- Content -->
+    <string name="back_button">Back</string>
+    <string name="next_button">Next</string>
+    <string name="home_button">Home</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title">Quick Quiz</string>
+    <string name="submit_answer">Submit</string>
+    <string name="next_question">Next</string>
+    <string name="score_text">Score: %1$d/%2$d</string>
+    <string name="question_number_of_total">Question %1$d of %2$d</string>
+    <string name="select_answer_prompt">Please select an answer!</string>
+    <string name="correct_feedback">Correct! 🎉\nWell done!</string>
+    <string name="incorrect_feedback">Oops! The correct answer is: %1$s</string>
+    <string name="see_results">See Results</string>
+</resources>
